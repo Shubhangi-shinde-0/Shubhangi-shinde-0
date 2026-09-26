@@ -31,6 +31,8 @@
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shubhangi-shinde-0&" alt="shubhangi-shinde-0" /></p>
 
 
+![Username's Leetcode Stats](https://leetcode.gasinski.dev/svg/*Shubhangi-0*?theme=nord)
+
 <!--
 **Shubhangi-shinde-0/Shubhangi-shinde-0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
